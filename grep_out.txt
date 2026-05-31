@@ -1,0 +1,68 @@
+169:// --- Types ---
+731:      default: // classic-dark
+766:      return "w-[1080px] h-[2600px]"; // Default pro scroll
+955:          <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/batthern.png')] opacity-20" />
+959:            <div className="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/natural-paper.png')] rounded-full" />
+1073:                'url("https://www.transparenttextures.com/patterns/carbon-fibre.png")',
+1212:                'url("https://www.transparenttextures.com/patterns/natural-paper.png")',
+1228:                'url("https://www.transparenttextures.com/patterns/batthern.png")',
+1246:                'url("https://www.transparenttextures.com/patterns/snow.png")',
+1269:                'url("https://www.transparenttextures.com/patterns/stardust.png")',
+1945:                'url("https://www.transparenttextures.com/patterns/natural-paper.png")',
+2078:                  src="https://upload.wikimedia.org/wikipedia/commons/e/ea/Logo_Krafton.png"
+2082:                  src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Tencent_logo.svg"
+2254:              <div>{customFooter || "CONNECTION_STABLE // 84.46.89.3947"}</div>
+2313:                    SEASON 01 // MATCH DAY 04
+2449:                    {customFooter || "BROADCAST_AUTH // SECURE_CHANNEL_V8"}
+2817:                'url("https://www.transparenttextures.com/patterns/black-linen.png")',
+2888:                'url("https://www.transparenttextures.com/patterns/cubes.png")',
+2903:                'url("https://www.transparenttextures.com/patterns/natural-paper.png")',
+4333:                      Security_Protocol_Active // 256bit_Encryption
+4585:// --- Components ---
+4684:  // --- Undo/Redo stacks for leaderboardOverrides ---
+4688:  // --- Undo/Redo stacks for importedLeaderboard ---
+4692:  // --- Ref tracking of last committed state to rate-limit inputs like teamName or kills typing ---
+4720:    setOverridesRedoStack([]); // Clear Redo
+4749:    setImportedRedoStack([]); // Clear Redo
+4913:    // Explicitly handle 429 even before checking content-type
+4958:      }, 60000); // Check every minute
+5244:      // Add delay between requests to avoid rate limits (429)
+5257:              // Update team name
+5264:              // Only update players if found, preserve existing teamName and logo
+5273:            // If slot doesn't exist and we are in team mode, maybe add it?
+5274:            // For now, let's just stick to existing slots or adding new ones if needed
+5308:    // 1. Exact match / candidate inclusion
+5312:    // 2. Substring match
+5346:        // Check if first row contains headers
+5364:          // Guess columns based on position if no headers matched:
+5449:    // 1. Strip UTF-8 BOM if present
+5452:    // 2. Extract contents of codeblocks if present (e.g. ```csv ... ``` or just ``` ... ```)
+5464:    // 3. Autodetect the primary delimiter: comma, semicolon, or tab
+5486:    // 4. Parse columns safely (handling quotes and escaped content)
+5523:    // 5. Clean Quotes & Trim cells, filter out noise lines (conversational lines)
+5552:    const example1 = '1,Team Soul,"Mortal, Regaltos, Viper, Aman",https://i.ibb.co/example1.png';
+5553:    const example2 = '2,GodLike,"Jonathan, ClutchGod, Zgod, Neyo",https://i.ibb.co/example2.png';
+5595:      // Check columns with extra permissive candidate mappings for AI and OCR resilience
+5629:        // Default positional guess if no header row matches:
+5682:          // Auto calculate points if not provided explicitly in total column
+5741:    const example1 = '1,Team Soul,5,2,30,45,75,https://i.ibb.co/example1.png';
+5742:    const example2 = '2,GodLike,5,1,25,35,60,https://i.ibb.co/example2.png';
+5784:        // Try to match logos from existing slots
+5837:      // Recalculate total points if kills or placement points changed
+6002:            // Recalculate points in code to avoid Gemini math errors
+6013:          // Check for duplicate ranks
+6063:      // Add delay between requests to avoid rate limits (429)
+6076:          // Merge logic: Take MAX kills (to avoid double counting overlapping screenshots),
+6077:          // keep best rank/placement points
+6165:          // Recalculate points if rank, kills, or placementPoints changed
+6174:              // Auto-update WWCD if rank changes
+6213:      // Recalculate points if rank, kills, or placementPoints changed
+6222:          // Auto-update WWCD if rank changes and it hasn't been manually edited yet
+6246:        // Wait a bit for any pending renders
+6260:        // html-to-image sometimes needs a "warm-up" call
+6263:        // Actual capture
+6316:        // Use manual WWCD if available, otherwise default to 1 if rank 1
+6360:    // Get headers from the first object
+6363:    // Create CSV rows, escaping values with quotes to handle commas
+6385:      // Clean up the URL object after a longer delay to ensure download starts
+6796:                    // Automatically strip leading numbering/prefixes (e.g. "1.", "1 -", "01:", "1. ", "01 ")
